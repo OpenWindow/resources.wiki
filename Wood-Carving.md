@@ -1,4 +1,5 @@
 ### Tools
+* Helvie knives (expensive) or Murphy knives
 
 Links:
 * https://www.youtube.com/watch?v=_dowMvWGuas
