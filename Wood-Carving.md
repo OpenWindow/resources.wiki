@@ -1,5 +1,8 @@
 ### Tools
-http://www.thesculpturestudio.com/woodCarvingTools.html
+
+Links:
+* http://www.thesculpturestudio.com/woodCarvingTools.html
+* https://www.amazon.com/Pevor-Professional-Handmade-Beginners-Reusable/dp/B0785RSBFN/ref=sr_1_14?ie=UTF8&qid=1521317881&sr=8-14&keywords=chip+carving+knives
 
 ### Materials
 **[Basswood](http://www.thesculpturestudio.com/typesOfWood.html):** 
