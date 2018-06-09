@@ -27,6 +27,19 @@ run command `move App.js App.tsx` (windows)
 
 change `import React from 'react';` to `import * as React from 'react';` in `app.tsx` file
 
+Initialize typescript by running command `npx tsc --init`
+
+Open tsconfig.json and uncomment "jsx" option. Change its value from preserve to react-native
+
+To start the project add below options to package.json file
+```
+"scripts": {
+    "start": "exp start --offline",
+    "ios": "exp ios"
+  }
+```
+Now run `yarn start`
+
 ###### Additional tools installed 
 **chocolately:**
 install chocolately from cmd (run as admin)
