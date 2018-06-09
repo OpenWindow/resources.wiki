@@ -1,4 +1,3 @@
-#### Setup ReactNative App Using Typescript
 Uses expo to create ReactNative App. 
 `npm i -g exp`
 error? - upgrade npm version (https://www.npmjs.com/package/npm-windows-upgrade) and run the above command
