@@ -6,6 +6,27 @@ error? - upgrade npm version (https://www.npmjs.com/package/npm-windows-upgrade)
 
 `exp init ts-app` to create the app
 
+open the project in vs code using command `code ts-app` from command line. 
+
+Add `"name" : "project name", "version" : "1.0.0" `fields to package.json file
+
+Install react-native-typescript-transformer as dev dependency to transpile typescript into javascript 
+
+`yarn add -D react-native-typescript-transformer typescript`
+(if yarn is not already installed install it using chocolately. see Additional tools installed section)
+
+add below options in app.json file
+``` 
+"packagerOpts":{
+      "sourceExts":["ts", "tsx"],
+      "transformer":"node_modules/react-native-typescript-transformer/index.js"
+}
+```
+
+run command `move App.js App.tsx` (windows)
+
+
+
 ###### Additional tools installed 
 **chocolately:**
 install chocolately from cmd (run as admin)
@@ -13,4 +34,7 @@ install chocolately from cmd (run as admin)
 **yarn:**
 from cmd run
 `choco install yarn`
+
+
+
 
