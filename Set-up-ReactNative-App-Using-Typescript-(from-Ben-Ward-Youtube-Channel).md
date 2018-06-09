@@ -1,6 +1,7 @@
-Uses expo to create ReactNative App. 
+Use expo to create ReactNative App. 
 `npm i -g exp`
-error? - upgrade npm version (https://www.npmjs.com/package/npm-windows-upgrade) and run the above command
+
+error? - upgrade npm version (https://www.npmjs.com/package/npm-windows-upgrade) and run the above command again
 
 `exp --version`   to make sure exp is installed
 
@@ -42,9 +43,13 @@ Now run `yarn start`
 
 ###### Additional tools installed 
 **chocolately:**
+
 install chocolately from cmd (run as admin)
-`@"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"`
+```
+@"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"
+```
 **yarn:**
+
 from cmd run
 `choco install yarn`
 
