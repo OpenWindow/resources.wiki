@@ -25,7 +25,7 @@ add below options in app.json file
 
 run command `move App.js App.tsx` (windows)
 
-
+change `import React from 'react';` to `import * as React from 'react';` in `app.tsx` file
 
 ###### Additional tools installed 
 **chocolately:**
